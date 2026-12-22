@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.8.0"
+  version: "1.9.0"
 
 package:
   name: watertap
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/w/watertap/watertap-${{ version }}.tar.gz
-  sha256: f64776ce506592ffea3439789998f38723a2f5340aab6bfd927e161655995742
+  sha256: 86526ceefe102d1e3a4ee9ec7d7b9452f7dc276a1f173b9da2fe036562019b07
 
 build:
   number: 0
